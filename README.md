@@ -31,12 +31,14 @@ This project is a lightweight AI-assisted literature search workflow for biomedi
 - Jupyter Notebook / JupyterLab
 
 Install dependencies (the notebook also includes a cell for this):
+```bash``
+pip install biopython pandas scikit-learn numpy sentence-transformers
 
 ## Authors
 - Gatigbene BOMBOMA
 - Nathan Ebina-Epomo
 - Maxime Ivan Youyidia
-```bash
 
 
-pip install biopython pandas scikit-learn numpy sentence-transformers
+
+
