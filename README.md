@@ -1,6 +1,6 @@
-# AI PubMed Article Search and APA Bibliography Generator
+# AI Research Assistant
 
-This project is a lightweight AI-assisted literature search workflow for biomedical articles on PubMed. It builds a PubMed query from user criteria, retrieves relevant records, ranks them by semantic similarity (TF-IDF and optional embeddings), and generates APA-style references (plus a JSON output that can be reused in a web app).
+This project is a lightweight AI-assisted literature search workflow. It builds a query from user criteria, retrieves relevant records, ranks them by semantic similarity (TF-IDF and optional embeddings), and generates APA, MLA and CSE style references (plus a JSON output that can be reused in a web app).
 
 ## What this notebook does
 
@@ -9,7 +9,7 @@ This project is a lightweight AI-assisted literature search workflow for biomedi
   - keywords
   - date range (YYYY:YYYY)
   - optional authors filter
-- Retrieve up to a configurable maximum number of articles from PubMed (MEDLINE format).
+- Retrieve up to a configurable maximum number of articles.
 - Create a clean dataframe with title, abstract, authors, journal, date, DOI, PMID.
 - Rank results using:
   - TF-IDF cosine similarity (always)
@@ -20,7 +20,7 @@ This project is a lightweight AI-assisted literature search workflow for biomedi
 
 ## Tech stack
 
-- PubMed access via NCBI Entrez (Biopython)
+- Platform access 
 - Ranking: scikit-learn (TF-IDF + cosine similarity)
 - Optional embeddings: sentence-transformers (`all-MiniLM-L6-v2`)
 - Data handling: pandas, numpy
